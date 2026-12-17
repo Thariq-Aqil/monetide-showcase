@@ -2,6 +2,8 @@
 
 Monetide is a personal finance app for keeping track of income and expenses in one place. It helps users review their cash flow and understand everyday spending.
 
+**Live demo:** [monetide.pages.dev](https://monetide.pages.dev)
+
 ## Highlights
 
 - Record income and expenses with categories, dates, and payment methods
